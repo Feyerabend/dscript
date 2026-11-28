@@ -41,19 +41,19 @@ Adobe's position revolves around a few key fronts:
   Adobe hasn't publicly sued or issued a statement on ArtCraft. Analysts also note the PR
   risk for Adobe after its $150 million U.S. Department of Justice settlement over
   subscription cancellation practices.
-  [1] (https://www.linkedin.com/posts/rorycanavan_adobe-settled-a-150-million-lawsuit-in-march-activity-7516078388168740864-7N28),
-  [2] (https://github.com/storytold/artcraft/issues/2016),
-  [3] (https://finance.biggo.com/news/3969ffe0-e181-451e-8cc7-f21136f246ed),
-  [4] (https://mergesociety.com/latest/adobe-in-trouble-after-a-developer-reverse-engineered-its-creative-suite),
-  [5] (https://www.youtube.com/watch?v=TQSnCBzgeeU),
-  [6] (https://www.tiktok.com/@reachfilms/video/7695129844903890189)
+  [1](https://www.linkedin.com/posts/rorycanavan_adobe-settled-a-150-million-lawsuit-in-march-activity-7516078388168740864-7N28),
+  [2](https://github.com/storytold/artcraft/issues/2016),
+  [3](https://finance.biggo.com/news/3969ffe0-e181-451e-8cc7-f21136f246ed),
+  [4](https://mergesociety.com/latest/adobe-in-trouble-after-a-developer-reverse-engineered-its-creative-suite),
+  [5](https://www.youtube.com/watch?v=TQSnCBzgeeU),
+  [6](https://www.tiktok.com/@reachfilms/video/7695129844903890189)
 
 * Free tiers and AI tools: Adobe already offers free entry points--such as free daily generations on Adobe Firefly
   and free trials for apps like Illustrator and Acrobat Pro--while leaning on paid Creative Cloud plans and AI
   add-ons for full professional workflows.
-  [1] (https://www.adobe.com/products/firefly.html),
-  [2] (https://www.adobe.com/acrobat/free-trial-download.html),
-  [3] (https://www.adobe.com/products/illustrator/free-trial-download.html)
+  [1](https://www.adobe.com/products/firefly.html),
+  [2](https://www.adobe.com/acrobat/free-trial-download.html),
+  [3](https://www.adobe.com/products/illustrator/free-trial-download.html)
 
 * Reliability and ecosystem gap: Early testers noted that ArtCraft's apps are rough alpha/experimental
   builds with missing formats, file-compatibility gaps, and no enterprise support or SLAs--areas where
