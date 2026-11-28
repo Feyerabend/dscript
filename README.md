@@ -58,10 +58,10 @@ Adobe's position revolves around a few key fronts:
 * Reliability and ecosystem gap: Early testers noted that ArtCraft's apps are rough alpha/experimental
   builds with missing formats, file-compatibility gaps, and no enterprise support or SLAs--areas where
   Adobe's mature tools and file ecosystems still hold an advantage.
-  [1] (https://www.youtube.com/watch?v=_pojeQDbt5Q),
-  [2] (https://medium.com/predict/artcraft-adobe-clones-end-of-subscription-793cfcf8080e),
-  [3] (https://www.youtube.com/watch?v=TQSnCBzgeeU),
-  [4] (https://www.linkedin.com/posts/rorycanavan_adobe-settled-a-150-million-lawsuit-in-march-activity-7516078388168740864-7N28)
+  [1](https://www.youtube.com/watch?v=_pojeQDbt5Q),
+  [2](https://medium.com/predict/artcraft-adobe-clones-end-of-subscription-793cfcf8080e),
+  [3](https://www.youtube.com/watch?v=TQSnCBzgeeU),
+  [4](https://www.linkedin.com/posts/rorycanavan_adobe-settled-a-150-million-lawsuit-in-march-activity-7516078388168740864-7N28)
 
 
 
@@ -137,8 +137,8 @@ regarding AI-built software clones.
 * Practical takeaway. In the EU, Adobe's Terms of Use prohibiting users from studying
   the app's behavior to replicate its ideas are unenforceable. In the U.S., violating
   those exact same terms exposes a developer to breach-of-contract damages.
-  [1] (https://www.legal500.com/intelligence/european-union/intellectual-property/software-functionality-or-language-not-protected-says-ecj),
-  [2] (https://www.torbengross.com/articles/is-it-legal-to-copy-software)
+  [1](https://www.legal500.com/intelligence/european-union/intellectual-property/software-functionality-or-language-not-protected-says-ecj),
+  [2](https://www.torbengross.com/articles/is-it-legal-to-copy-software)
 
 
 #### 3. Patent Law (No Clean-Room Safe Harbor)
@@ -156,7 +156,7 @@ regarding AI-built software clones.
 * U.S. treble damages risk. U.S. software patents are broader, and AI prompt logs
   instructing an agent to "recreate Feature X from Photoshop" can be used in discovery
   to prove willful infringement, tripling financial damages.
-  [1] (https://www.reedsmith.com/our-insights/blogs/technology-law-dispatch/102nbig/clean-room-coding-in-the-age-of-ai-who-owns-the-code/)
+  [1](https://www.reedsmith.com/our-insights/blogs/technology-law-dispatch/102nbig/clean-room-coding-in-the-age-of-ai-who-owns-the-code/)
 
 
 #### 4. EU AI Act & Training Data Compliance
@@ -173,10 +173,10 @@ regarding AI-built software clones.
   "fair use" defense. If an AI coding agent was trained on proprietary code or scraped
   data in violation of an opt-out, deploying that model or its outputs in the EU carries
   direct regulatory and civil liability.
-  [1] (https://www.europarl.europa.eu/RegData/etudes/ATAG/2025/769585/EPRS_ATA(2025)769585_EN.pdf),
-  [2] (https://www.gulliksson.se/can-copyright-protected-material-be-used-to-train-ai-models/),
-  [3] (https://iapp.org/news/a/the-eu-ai-act-and-copyrights-compliance),
-  [4] (https://www.stibbe.com/publications-and-insights/ai-copyright-claims-in-europe-key-considerations)
+  [1](https://www.europarl.europa.eu/RegData/etudes/ATAG/2025/769585/EPRS_ATA(2025)769585_EN.pdf),
+  [2](https://www.gulliksson.se/can-copyright-protected-material-be-used-to-train-ai-models/),
+  [3](https://iapp.org/news/a/the-eu-ai-act-and-copyrights-compliance),
+  [4](https://www.stibbe.com/publications-and-insights/ai-copyright-claims-in-europe-key-considerations)
 
 
 #### 5. User Interface, Trade Dress, and Unfair Competition
